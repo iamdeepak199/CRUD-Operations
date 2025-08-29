@@ -1,0 +1,37 @@
+{
+  "name": "crud-operations-using-node",
+  "version": "1.0.0",
+  "description": "CRUD Operations for Understanding APIs (Node.js + Express)",
+  "keywords": [
+    "CRUD",
+    "Operations",
+    "Node.js",
+    "Express.js",
+    "REST API",
+    "Create Read Update Delete",
+    "Backend Development",
+    "JavaScript",
+    "API Example"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/iamdeepak199/crud-operations-using-node.git"
+  },
+  "license": "ISC",
+  "author": "Deepak Bhardwaj",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Run API tests using Postman or cURL\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "mysql2": "^3.11.0",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
